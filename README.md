@@ -38,7 +38,7 @@ A browser-based property-trading game with a Python rules engine, FastAPI backen
 
 ## 🏆 Hackathons & Awards
 
-- **🥈 2nd place, Innovation Hack 2026** (Cementownia Warta S.A.): LabOK, a team concept and AI-built prototype for paperless supervision of laboratory equipment.
+- **🥈 2nd place, Innovation Hack 2026** (Cementownia Warta S.A.): [LabOK](https://github.com/dngrs-dev/LabOK), a team concept and AI-built prototype for paperless supervision of laboratory equipment. [Live demo](https://dngrs-dev.github.io/LabOK/)
 - **HackNation 2026**: [Vedra](https://github.com/dngrs-dev/Vedra), a team prototype assessing water shortage on farm parcels (FastAPI, React).
 - **HackNation 2026**: [Odwołania2JSON](https://github.com/dngrs-dev/O2J), turning digital and scanned appeal documents into structured JSON (Python, OCR).
 - **NASA Space Apps Challenge 2026**: [Last Outpost](https://github.com/dngrs-dev/last-outpost_survive-beyond-earth), a turn-based lunar survival game (React, TypeScript, FastAPI). [Live demo](https://last-outpost-survive-beyond-earth-seven.vercel.app)
